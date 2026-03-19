@@ -1,11 +1,17 @@
 # Grady Paralysis
 ---
 ## Equipe 
-* Nick - Programação e Líder
-* Wallace - Programação
-* João - Programação
-* Kaleb - Modelagem 3D
-* Gabriel - Modelagem 3D  Design
+Nome | Cargo
+--- | ---
+Nick | Programação e Líder
+Wallace | Programação
+João | Programação
+Kaleb | Modelagem 3D
+Gabriel | Modelagem 3D e Design
+
+## Linguagem e Engine
+
+Unreal Engine 4, BluePrint 
 
 ## Referências de Inpirações 
 * __*Outlast*__ - Cenário
@@ -18,3 +24,4 @@ Controlamos um Personagem com paralisia do sono e sonambulismo, que numa noite, 
 
 ## Recado dos Dev 
 **Esperamos que se divirta, aceitamos Feeddback!! <3**
+Dêem uma olhada na nossa apresentação [Apresentação do Jogo - Canva](https://www.canva.com/design/DAGnHBJO2yg/FYmlcyQgdFxc_-feREVNBg/view?utm_content=DAGnHBJO2yg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h10286a1ae1#1)
