@@ -23,5 +23,5 @@ Unreal Engine 4, BluePrint
 Controlamos um Personagem com paralisia do sono e sonambulismo, que numa noite, sofre de alucinações. Precisamos prosseguir pela casa e resolver o problema.
 
 ## Recado dos Dev 
-**Esperamos que se divirta, aceitamos Feeddback!! <3**
+**Esperamos que se divirta, aceitamos Feeddback!! ❤️**
 Dêem uma olhada na nossa apresentação [Apresentação do Jogo - Canva](https://www.canva.com/design/DAGnHBJO2yg/FYmlcyQgdFxc_-feREVNBg/view?utm_content=DAGnHBJO2yg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h10286a1ae1#1)
